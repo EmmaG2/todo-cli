@@ -34,7 +34,7 @@ A minimal, fast command-line task manager written in Rust. Tasks are stored loca
 ### Build from source
 
 ```bash
-git clone https://github.com/your-username/task-cli.git
+git clone https://github.com/EmmaG2/todo-cli
 cd task-cli
 cargo build --release
 ```
@@ -186,7 +186,3 @@ The test suite covers:
 | `storage.rs` | `save_and_load_roundtrip`     | All fields survive a write-read cycle             |
 
 ---
-
-## License
-
-This project is released under the [MIT License](LICENSE).
